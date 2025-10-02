@@ -444,4 +444,11 @@ p {
     margin-left: 20px;
     margin-top: 20px;
   }
+  .vedio-coronal {
+  width: 700px;
+  height: 400px;
+  margin-top: -170px;
+  border-radius: 5px;
 }
+}
+
